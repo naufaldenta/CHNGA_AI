@@ -1,0 +1,10 @@
+.env
+.idea
+vendor
+.storage
+# Ignore Google Cloud credentials
+storage/main-cedar-391910-cd7c5ebfdd8b.json
+assets/upload/googleTranslateCredential/main-cedar-391910-cd7c5ebfdd8b.json
+assets/upload/googleTranslateCredential/sTAXOQz0uddbopL0E0e0PIXpnmAIX8rzhtZHMKBt.json
+assets/main-cedar-391910-cd7c5ebfdd8b.json
+main-cedar-391910-cd7c5ebfdd8b.json
